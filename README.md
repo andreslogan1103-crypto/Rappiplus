@@ -218,7 +218,7 @@ The experiment did not demonstrate statistically significant improvements.
 
 👨‍💻 Author
 Camilo Andres Delgado
-Data Analyst
+Data Analyst / Quality Analyst
 📍 Bogotá, Colombia
 📊 Data Analytics | Business Intelligence | SQL | Python | Power BI
 ⭐ Thank you for visiting this repository.
